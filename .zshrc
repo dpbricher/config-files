@@ -4,23 +4,30 @@ export ZSH_TMUX_AUTOSTART=true
 
 source /home/deanr/.antigen/antigen.zsh
 
-# Load the oh-my-zsh's library.
-antigen use oh-my-zsh
+if [[ -f ~/.antigen/init.zsh ]]; then
+  source ~/.antigen/init.zsh
+else
+  # Load the oh-my-zsh's library.
+  antigen use oh-my-zsh
 
-# Bundles from the default repo (robbyrussell's oh-my-zsh).
-antigen bundle jump
+  # Bundles from the default repo (robbyrussell's oh-my-zsh).
+  antigen bundle jump
 
-# Syntax highlighting bundle.
-antigen bundle zsh-users/zsh-syntax-highlighting
+  # Syntax highlighting bundle.
+  antigen bundle zsh-users/zsh-syntax-highlighting
 
-# Bundle tmux plugin solely for autostart
-antigen bundle tmux
+  # Bundle tmux plugin solely for autostart
+  antigen bundle tmux
 
-# Load the theme.
-antigen theme robbyrussell
+  # Load the theme.
+  antigen theme robbyrussell
 
-# Tell antigen that you're done.
-antigen apply
+  # Tell antigen that you're done.
+  antigen apply
+
+  # Generate the static cache file for next time
+  antigen cache-gen
+fi
 
 # aliases
 unalias grep
