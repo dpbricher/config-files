@@ -710,7 +710,7 @@ save_to_clipboard = false
 semantic_escape_chars = ",│`|:\"' ()[]{}<>"
 
 [shell]
-program = "/bin/zsh"
+program = "/bin/bash"
 
 [window]
 decorations = "None"
