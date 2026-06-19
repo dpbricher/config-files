@@ -43,11 +43,14 @@ alias dls='docker ps --format "table {{.ID}}\t{{.Image}}\t{{.Status}}\t{{.Names}
 alias dcls='docker compose ps --format "table {{.Name}}\t{{.Image}}\t{{.Service}}\t{{.Status}}\t{{.Ports}}"'
 
 export KUBECONFIG="$KUBECONFIG:/home/deanr/.kube/config"
+export PATH=~/.npm-global/bin:$PATH
 export XDG_CONFIG_HOME="$HOME/.xdg-config"
 
 # enable buildkit for Docker
 export DOCKER_BUILDKIT=1
 # and for Docker Compose
 export COMPOSE_DOCKER_CLI_BUILD=1
+# need this because of Cloudflare Gateway (work laptop system store has them, but by default node does not)
+export NODE_OPTIONS="--use-system-ca"
 
 source ~/.kube-aliases.zsh

@@ -11,6 +11,9 @@ $env.DOCKER_BUILDKIT = 1
 # and for Docker Compose
 $env.COMPOSE_DOCKER_CLI_BUILD = 1
 
+# need this because of Cloudflare Gateway (work laptop system store has them, but by default node does not)
+$env.NODE_OPTIONS = "--use-system-ca"
+
 $env.path ++= ["~/.npm-global/bin"]
 
 alias g = git
