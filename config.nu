@@ -26,4 +26,4 @@ alias o = xdg-open
 
 def ccd [] { pwd | xclip -selection clipboard }
 
-source kube-aliases.nu
+source ~/.kube-aliases.nu

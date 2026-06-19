@@ -513,6 +513,7 @@ keybinds {
   }
   scroll {
     // pane
+    bind "q" { ScrollToBottom; SwitchToMode "Normal"; }
     bind "Ctrl z" { ToggleFocusFullscreen; }
   } 
 }
