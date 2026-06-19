@@ -28,6 +28,11 @@ jj rebase --source 'latest((..main)+ & ..@)' --onto main
 code.merge-args = ["--disable-extensions", "--sync=off", "--wait", "--merge", "$left", "$right", "$base", "$output"]
 difft.diff-args = ["--color=always", "$left", "$right"]
 
+[merge-tools.omni]
+program = "omnidiff"
+diff-args = ["--layout=side-by-side", "$left", "$right"]
+diff-invocation-mode = "file-by-file"
+
 [revset-aliases]
 C = '@+'
 M = 'main'
